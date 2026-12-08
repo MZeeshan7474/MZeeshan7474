@@ -8,7 +8,6 @@ Dallas, Texas | zyounas@smu.edu
 
 I am a machine learning researcher working on intelligent transportation systems. My research connects computer vision, deep reinforcement learning, and simulation to make traffic signal control more reliable and more equitable.
 
-- Graduate Research Assistant on a research project supported by the Federal Highway Administration (FHWA), working on AI for traffic monitoring and signal control
 - Dissertation: *An Integrated Computer Vision and Machine Learning Framework for Adaptive Signal Control with an Equity Perspective*
 - Building vision-based reinforcement learning controllers for traffic signals and testing them under rain, snow, and low light
 - Using digital twins (SUMO, CARLA, Unity) to validate what camera-based systems report before anyone relies on it
@@ -40,7 +39,7 @@ I am a machine learning researcher working on intelligent transportation systems
 - **PeerJ Computer Science**, 2024. Categorization of tweets for damages: infrastructure and human damage assessment using fine-tuned BERT model
 - **Expert Systems with Applications** (Elsevier), 2023. Automated defect identification for cell phones using language context, linguistic and smoke-word models
 
-Full list: [ORCID](https://orcid.org/0000-0002-5245-9812)
+Full list: [Google Scholar](https://scholar.google.com/citations?user=l82R68gAAAAJ&hl=en) | [ORCID](https://orcid.org/0000-0002-5245-9812)
 
 ## Projects
 
@@ -57,4 +56,4 @@ Python, PyTorch, SUMO, CARLA, Unity, YOLO, Hugging Face Transformers, SHAP
 
 ## Connect With Me
 
-[ORCID](https://orcid.org/0000-0002-5245-9812) | zyounas@smu.edu
+[LinkedIn](https://www.linkedin.com/in/m-zeeshan-younas-3313349b/) | [Google Scholar](https://scholar.google.com/citations?user=l82R68gAAAAJ&hl=en) | [ORCID](https://orcid.org/0000-0002-5245-9812) | zyounas@smu.edu
