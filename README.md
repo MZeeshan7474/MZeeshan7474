@@ -2,7 +2,7 @@
 
 **PhD Candidate | Lyle School of Engineering, Southern Methodist University, Dallas, Texas, USA**
 
-Dallas, Texas | zyounas@smu.edu
+
 
 ## About Me
 
