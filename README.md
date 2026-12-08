@@ -8,6 +8,7 @@ Dallas, Texas | zyounas@smu.edu
 
 I am a machine learning researcher working on intelligent transportation systems. My research connects computer vision, deep reinforcement learning, and simulation to make traffic signal control more reliable and more equitable.
 
+- Graduate Research Assistant on a research project supported by the Federal Highway Administration (FHWA), working on AI for traffic monitoring and signal control
 - Dissertation: *An Integrated Computer Vision and Machine Learning Framework for Adaptive Signal Control with an Equity Perspective*
 - Building vision-based reinforcement learning controllers for traffic signals and testing them under rain, snow, and low light
 - Using digital twins (SUMO, CARLA, Unity) to validate what camera-based systems report before anyone relies on it
