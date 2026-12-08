@@ -50,6 +50,19 @@ Full list: [Google Scholar](https://scholar.google.com/citations?user=l82R68gAAA
 | [marl-knowledge-sharing-racing](https://github.com/MZeeshan7474/marl-knowledge-sharing-racing) | Multi-agent reinforcement learning racing simulation in which agents share what they learn |
 | [adas-complaint-failure-classification](https://github.com/MZeeshan7474/adas-complaint-failure-classification) | Classifies driver-assistance failures from NHTSA consumer complaints |
 
+## Certifications
+
+- [Moody School Leadership Academy](https://www.credly.com/badges/33c504e1-4740-41a0-b4a6-4b4cc07c4e87), Moody School of Graduate and Advanced Studies, SMU (2026)
+- [Responsible Conduct of Research (RCR): Engineering and Computing](https://www.citiprogram.org/verify/?wc0aaada9-7f87-4106-89a2-1796882055c7-73086324), CITI Program (2025)
+- Certificate of Reviewing, IEEE (2025)
+- Certificate of Reviewing, Elsevier (2023)
+- Data Analytics and Business Intelligence, Virtual University (2023)
+- [Introduction to Microsoft Azure Cloud Services](https://www.coursera.org/account/accomplishments/certificate/YL4QVDEA6TXR), Microsoft (2022)
+- [SQL for Data Science](https://www.coursera.org/account/accomplishments/certificate/DZCTHX4BHWUZ), University of California, Davis (2022)
+- [Data Analytics Methods for Marketing](https://www.coursera.org/account/accomplishments/certificate/MTLGSFZL7QVU), Meta (2022)
+- [Data Analysis with Python](https://www.coursera.org/account/accomplishments/certificate/DC93785CQWSA), IBM (2022)
+- [Share Data Through the Art of Visualization](https://www.coursera.org/account/accomplishments/certificate/53L636UXKUGS), Google (2022)
+
 ## Tools
 
 Python, PyTorch, SUMO, CARLA, Unity, YOLO, Hugging Face Transformers, SHAP
