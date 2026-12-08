@@ -21,6 +21,12 @@ I am a machine learning researcher working on intelligent transportation systems
 - Digital Twin Simulation (SUMO, CARLA, Unity)
 - Explainable AI (SHAP, LIME)
 - Natural Language Processing and text mining for vehicle and product defect discovery
+- Multi-Agent Reinforcement Learning for autonomous driving, robot coordination, and drone fleet routing
+- Electric Vehicle Analytics: explainable range prediction and validation across vehicle groups
+- Smart Grid Analytics: electricity theft and fraud detection with deep learning and stacked ensembles
+- Network Security: open-world intrusion detection with conformal prediction
+- Time Series Forecasting for airline route passenger demand
+- Social Media Analytics: disaster damage assessment from tweets with fine-tuned BERT
 
 ## Selected Publications
 
