@@ -56,4 +56,4 @@ Python, PyTorch, SUMO, CARLA, Unity, YOLO, Hugging Face Transformers, SHAP
 
 ## Connect With Me
 
-[LinkedIn](https://www.linkedin.com/in/m-zeeshan-younas-3313349b/) | [Google Scholar](https://scholar.google.com/citations?user=l82R68gAAAAJ&hl=en) | [ORCID](https://orcid.org/0000-0002-5245-9812) | zyounas@smu.edu
+[LinkedIn](https://www.linkedin.com/in/m-zeeshan-younas-3313349b/) | [Google Scholar](https://scholar.google.com/citations?user=l82R68gAAAAJ&hl=en) | [ResearchGate](https://www.researchgate.net/profile/M-Zeeshan-Younas) | [ORCID](https://orcid.org/0000-0002-5245-9812) | zyounas@smu.edu
