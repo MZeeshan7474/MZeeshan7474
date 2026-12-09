@@ -46,6 +46,7 @@ Full list: [Google Scholar](https://scholar.google.com/citations?user=l82R68gAAA
 
 | Repository | What it does |
 |---|---|
+| ev-charging-driver-statements (private for now) | Tests whether an EV charging site can trust the departure times drivers state, using 45,989 real charging sessions |
 | [emergency-vehicle-corridor-sumo](https://github.com/MZeeshan7474/emergency-vehicle-corridor-sumo) | Clears a signal corridor for an ambulance in SUMO and measures the travel time saved |
 | [warehouse-robots-learned-coordination](https://github.com/MZeeshan7474/warehouse-robots-learned-coordination) | Compares a rule-based planner with a learned policy for coordinating warehouse robots |
 | [marl-knowledge-sharing-racing](https://github.com/MZeeshan7474/marl-knowledge-sharing-racing) | Multi-agent reinforcement learning racing simulation in which agents share what they learn |
