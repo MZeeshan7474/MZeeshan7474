@@ -28,20 +28,6 @@ I am a machine learning researcher working on intelligent transportation systems
 - Time Series Forecasting for airline route passenger demand
 - Social Media Analytics: disaster damage assessment from tweets with fine-tuned BERT
 
-## Selected Publications
-
-- **Transportation Research Record**, 2026. Traffic Object Detection Across Diverse Environmental Conditions: Comparative Performance Evaluation of Computer-Vision Models
-- **Journal of Computer Virology and Hacking Techniques** (Springer), 2026. Operationally calibrated open-world zero-day intrusion detection using hybrid conformal abstention (sole author)
-- **Discover Vehicles** (Springer), 2026. A protocol-aware learning framework for harmonizing and translating official electric vehicle range labels across regulatory standards
-- **Discover Artificial Intelligence** (Springer), 2026. Capacity and competition aware machine learning for airline route passenger traffic forecasting and operational decision support
-- **International Journal of Data Science and Analytics** (Springer), 2026. Explainable machine learning for electric vehicle EPA range prediction: compact feature design, ablation analysis, and out-of-group validation
-- **International Journal of Information Technology** (Springer), 2026. Explainable fraud detection in smart grids using enhanced deep learning approach
-- **Energy Reports** (Elsevier), 2025. Robust resampling and stacked learning models for electricity theft detection in smart grid
-- **PeerJ Computer Science**, 2024. Categorization of tweets for damages: infrastructure and human damage assessment using fine-tuned BERT model
-- **Expert Systems with Applications** (Elsevier), 2023. Automated defect identification for cell phones using language context, linguistic and smoke-word models
-
-Full list: [Google Scholar](https://scholar.google.com/citations?user=l82R68gAAAAJ&hl=en) | [ORCID](https://orcid.org/0000-0002-5245-9812)
-
 ## Projects
 
 | Repository | What it does |
