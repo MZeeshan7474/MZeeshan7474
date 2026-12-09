@@ -20,7 +20,7 @@ I am a machine learning researcher working on intelligent transportation systems
 - Computer Vision (YOLOv11, ByteTrack) for traffic monitoring
 - Digital Twin Simulation (SUMO, CARLA, Unity)
 - Explainable AI (SHAP, LIME)
-- Natural Language Processing and text mining for vehicle and product defect discovery
+- Natural Language Processing and text mining for vehicle and product defect discovery, using contextual features (BERT, word2vec) and textual features (part-of-speech tags, smoke-word and domain-specific lexicons, discrete emotions, sentiment)
 - Multi-Agent Reinforcement Learning for autonomous driving, robot coordination, and drone fleet routing
 - Electric Vehicle Analytics: explainable range prediction and validation across vehicle groups
 - Smart Grid Analytics: electricity theft and fraud detection with deep learning and stacked ensembles
