@@ -32,6 +32,7 @@ I am a machine learning researcher working on intelligent transportation systems
 
 | Repository | What it does |
 |---|---|
+| [explainable-ev-range-prediction](https://github.com/MZeeshan7474/explainable-ev-range-prediction) | Interactive explainable AI research demonstration for EV EPA range prediction, compact feature design, feature ablation, and out-of-group validation, accompanying my [published Springer Nature research](https://doi.org/10.1007/s41060-026-01216-4) |
 | [smartphone-defect-discovery-nlp](https://github.com/MZeeshan7474/smartphone-defect-discovery-nlp) | Interactive NLP research demonstration for detecting smartphone performance defects from customer reviews using learned smoke-word features and machine learning, accompanying my [published Elsevier research](https://doi.org/10.1016/j.eswa.2023.120236) |
 | [htcca-open-world-ids](https://github.com/MZeeshan7474/htcca-open-world-ids) | Interactive research simulator for open-world zero-day intrusion detection using hybrid novelty scoring, benign-calibrated thresholds and conformal abstention, accompanying my [published Springer Nature research](https://doi.org/10.1007/s11416-026-00692-3) |
 | ev-charging-driver-statements (exploring this area out of curiosity) | Tests whether an EV charging site can trust the departure times drivers state, using real charging sessions |
