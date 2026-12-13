@@ -32,6 +32,7 @@ I am a machine learning researcher working on intelligent transportation systems
 
 | Repository | What it does |
 |---|---|
+| [airline-route-intelligence](https://github.com/MZeeshan7474/airline-route-intelligence) | Interactive airline passenger traffic forecasting with browser-based XGBoost, capacity and competition analysis, predictive uncertainty and [published research](https://doi.org/10.1007/s44163-026-02300-1) |
 | [explainable-smart-grid-fraud-detection](https://github.com/MZeeshan7474/explainable-smart-grid-fraud-detection) | Interactive smart grid electricity theft screening, explainable AI, class balancing and MARS metrics, accompanying my [published Springer Nature research](https://doi.org/10.1007/s41870-025-03083-x) |
 | [explainable-ev-range-prediction](https://github.com/MZeeshan7474/explainable-ev-range-prediction) | Interactive explainable AI research demonstration for EV EPA range prediction, compact feature design, feature ablation, and out-of-group validation, accompanying my [published Springer Nature research](https://doi.org/10.1007/s41060-026-01216-4) |
 | [smartphone-defect-discovery-nlp](https://github.com/MZeeshan7474/smartphone-defect-discovery-nlp) | Interactive NLP research demonstration for detecting smartphone performance defects from customer reviews using learned smoke-word features and machine learning, accompanying my [published Elsevier research](https://doi.org/10.1016/j.eswa.2023.120236) |
