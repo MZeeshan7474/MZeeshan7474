@@ -32,6 +32,7 @@ I am a machine learning researcher working on intelligent transportation systems
 
 | Repository | What it does |
 |---|---|
+| [htcca-open-world-ids](https://github.com/MZeeshan7474/htcca-open-world-ids) | Interactive research simulator for open-world zero-day intrusion detection using hybrid novelty scoring, benign-calibrated thresholds and conformal abstention, accompanying my [published Springer Nature research](https://doi.org/10.1007/s11416-026-00692-3) |
 | ev-charging-driver-statements (exploring this area out of curiosity) | Tests whether an EV charging site can trust the departure times drivers state, using real charging sessions |
 | fleetdrone-hybrid-rl (exploring this area out of curiosity) | Simulates a delivery-drone fleet and compares rule-based routing with a hybrid reinforcement learning approach |
 | [drone-airspace-traffic-management](https://github.com/MZeeshan7474/drone-airspace-traffic-management) | Simulates delivery drones sharing one city sky and compares a central planner with first filed, first served on safety, delay and fairness |
