@@ -8,10 +8,15 @@
 
 I am a machine learning researcher working on intelligent transportation systems. My research connects computer vision, deep reinforcement learning, and simulation to make traffic signal control more reliable and more equitable.
 
+**Doctoral Research**
+
 - Dissertation: *An Integrated Computer Vision and Machine Learning Framework for Adaptive Signal Control with an Equity Perspective*
 - Building vision-based reinforcement learning controllers for traffic signals and testing them under rain, snow, and low light
 - Using digital twins (SUMO, Unity) to validate camera-based traffic monitoring and performance measures against simulation ground truth
-- Applying explainable AI (SHAP, LIME) to interpret model predictions and identify the features that influence their decisions
+
+**Other Research and Professional Service**
+
+- Applying explainable AI (SHAP, LIME) to interpret model predictions in separate research on electric vehicle range prediction and smart grid fraud detection
 - Peer reviewer for scientific journals published by Springer Nature, Elsevier, and IEEE
 
 ## Research Expertise
