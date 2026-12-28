@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile/header-motion.gif" alt="Zeeshan Younas, PhD Scholar in Computer Science at SMU, Artificial Intelligence researcher; illustrative animated neural network with input, hidden and output layers" width="100%"/>
+  <img src="assets/profile/header-motion.gif" alt="Zeeshan Younas, PhD Scholar in Computer Science at SMU, specializing in Artificial Intelligence; illustrative animated neural network with input, hidden and output layers" width="100%"/>
 </p>
 
 <p align="center">
@@ -14,10 +14,10 @@
 
 ## About Me
 
-I am a PhD researcher in Computer Science at Southern Methodist University (SMU), specializing in Artificial Intelligence (AI), with a master's degree in Computer Science specializing in Data Science. My research interests include machine learning, deep reinforcement learning, computer vision, natural language processing, digital twins, explainable AI, and autonomous systems. My work focuses on developing reliable, interpretable, and data-driven AI solutions for real-world applications. I also serve as a peer reviewer for scientific journals published by Springer Nature, Elsevier, and IEEE.
+I am a PhD Scholar in Computer Science at Southern Methodist University (SMU), specializing in Artificial Intelligence (AI), with a master's degree in Computer Science specializing in Data Science. My research interests include machine learning, deep reinforcement learning, computer vision, natural language processing, digital twins, explainable AI, and autonomous systems. My work focuses on developing reliable, interpretable, and data-driven AI solutions for real-world applications. I also serve as a peer reviewer for scientific journals published by Springer Nature, Elsevier, and IEEE.
 
 
-![Research highlights: AI and machine learning doctoral research, five published-paper project demos, journal peer review](assets/profile/highlights.svg)
+![Research highlights: PhD Scholar in AI and machine learning, five published-paper project demos, journal peer review](assets/profile/highlights.svg)
 
 [![Research in motion: camera-equipped traffic signals, tracked vehicles entering only on green, vehicle queues at red lights and protected pedestrian crossings. Illustrative animation, not experimental results.](assets/profile/research-in-motion.gif)](https://mzeeshan7474.github.io/portfolio/#panorama)
 
