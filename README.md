@@ -1,12 +1,17 @@
-# Hi, I am Zeeshan Younas 👋
+<p align="center">
+  <img src="assets/profile/header.svg" alt="Zeeshan Younas, PhD Candidate in Computer Science at SMU, Artificial Intelligence researcher" width="100%"/>
+</p>
 
-**PhD Candidate | Lyle School of Engineering, Southern Methodist University, Dallas, Texas, USA**
-
-
+<p align="center">
+  <a href="https://mzeeshan7474.github.io/"><b>Research Portfolio</b></a> · <a href="https://www.linkedin.com/in/m-zeeshan-younas-3313349b/">LinkedIn</a> · <a href="https://scholar.google.com/citations?user=l82R68gAAAAJ&amp;hl=en">Google Scholar</a> · <a href="https://orcid.org/0000-0002-5245-9812">ORCID</a>
+</p>
 
 ## About Me
 
 I am a PhD researcher in Computer Science at Southern Methodist University (SMU), specializing in Artificial Intelligence (AI), with a master's degree in Computer Science specializing in Data Science. My research interests include machine learning, deep reinforcement learning, computer vision, natural language processing, digital twins, explainable AI, and autonomous systems. My work focuses on developing reliable, interpretable, and data-driven AI solutions for real-world applications. I also serve as a peer reviewer for scientific journals published by Springer Nature, Elsevier, and IEEE.
+
+
+![Research highlights: FHWA-funded doctoral research, five published-paper project demos, journal peer review](assets/profile/highlights.svg)
 
 ## Research Expertise
 
@@ -22,7 +27,21 @@ I am a PhD researcher in Computer Science at Southern Methodist University (SMU)
 - Time Series Forecasting for airline route passenger demand
 - Social Media Analytics: disaster damage assessment from tweets with fine-tuned BERT
 
-## Projects
+## Featured Research Projects
+
+Selected interactive demonstrations accompanying published research. Select a card to open its repository.
+
+[![Airline Route Intelligence: Passenger demand forecasting; Capacity, competition and uncertainty](assets/profile/airline-route-intelligence.svg)](https://github.com/MZeeshan7474/airline-route-intelligence)
+
+[![Smart Grid Fraud Detection: Electricity theft screening; Class balancing and model interpretation](assets/profile/explainable-smart-grid-fraud-detection.svg)](https://github.com/MZeeshan7474/explainable-smart-grid-fraud-detection)
+
+[![EV Range Prediction: Explainable EPA range modeling; Feature ablation and group validation](assets/profile/explainable-ev-range-prediction.svg)](https://github.com/MZeeshan7474/explainable-ev-range-prediction)
+
+[![Smartphone Defect Discovery: Product review mining; Learned smoke-word features](assets/profile/smartphone-defect-discovery-nlp.svg)](https://github.com/MZeeshan7474/smartphone-defect-discovery-nlp)
+
+[![Open-World Intrusion Detection: Zero-day threat screening; Conformal abstention and novelty scoring](assets/profile/htcca-open-world-ids.svg)](https://github.com/MZeeshan7474/htcca-open-world-ids)
+
+## All Projects
 
 | Repository | What it does |
 |---|---|
