@@ -15,7 +15,7 @@
 I am a PhD researcher in Computer Science at Southern Methodist University (SMU), specializing in Artificial Intelligence (AI), with a master's degree in Computer Science specializing in Data Science. My research interests include machine learning, deep reinforcement learning, computer vision, natural language processing, digital twins, explainable AI, and autonomous systems. My work focuses on developing reliable, interpretable, and data-driven AI solutions for real-world applications. I also serve as a peer reviewer for scientific journals published by Springer Nature, Elsevier, and IEEE.
 
 
-![Research highlights: FHWA-funded doctoral research, five published-paper project demos, journal peer review](assets/profile/highlights.svg)
+![Research highlights: AI and machine learning doctoral research, five published-paper project demos, journal peer review](assets/profile/highlights.svg)
 
 ## Research Expertise
 
