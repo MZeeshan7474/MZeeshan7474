@@ -17,6 +17,8 @@ I am a PhD researcher in Computer Science at Southern Methodist University (SMU)
 
 ![Research highlights: AI and machine learning doctoral research, five published-paper project demos, journal peer review](assets/profile/highlights.svg)
 
+[![Research in motion: animated illustrative traffic intersection with vehicle tracking, changing signals and the AI control loop. Not live traffic or experimental results.](assets/profile/research-in-motion.gif)](https://mzeeshan7474.github.io/portfolio/#panorama)
+
 ## Research Expertise
 
 - Deep Reinforcement Learning (DQN, MADDPG, MAPPO, QMIX) for traffic signal control and multi-agent coordination
