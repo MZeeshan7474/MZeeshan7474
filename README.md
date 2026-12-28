@@ -6,7 +6,7 @@
 
 ## About Me
 
-I am a machine learning researcher working on intelligent transportation systems. My research connects computer vision, deep reinforcement learning, and simulation to make traffic signal control more reliable and more equitable.
+I am a PhD researcher in Computer Science at Southern Methodist University (SMU), specializing in Artificial Intelligence (AI). My doctoral research focuses on intelligent transportation systems, while my broader research addresses the reliability, interpretability, and practical applications of machine learning across different domains.
 
 **Doctoral Research**
 
@@ -16,7 +16,8 @@ I am a machine learning researcher working on intelligent transportation systems
 
 **Other Research and Professional Service**
 
-- Applying explainable AI (SHAP, LIME) to interpret model predictions in separate research on electric vehicle range prediction and smart grid fraud detection
+Beyond my dissertation, I conduct research in explainable machine learning, natural language processing, deep learning, multi-agent systems, and predictive analytics. My work spans electric vehicle analytics, smart grid fraud detection, cybersecurity, airline demand forecasting, autonomous systems, product defect discovery, and disaster damage assessment. Across these areas, I emphasize model reliability, interpretability, and rigorous experimental validation.
+
 - Peer reviewer for scientific journals published by Springer Nature, Elsevier, and IEEE
 
 ## Research Expertise
