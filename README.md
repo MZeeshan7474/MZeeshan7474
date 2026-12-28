@@ -16,7 +16,7 @@ I am a PhD researcher in Computer Science at Southern Methodist University (SMU)
 
 **Other Research and Professional Service**
 
-Beyond my dissertation, I conduct research in explainable machine learning, natural language processing, deep learning, multi-agent systems, and predictive analytics. My work spans electric vehicle analytics, smart grid fraud detection, cybersecurity, airline demand forecasting, autonomous systems, product defect discovery, and disaster damage assessment. Across these areas, I emphasize model reliability, interpretability, and rigorous experimental validation.
+Building on my master's research in Data Science and continuing through my doctoral studies, my broader research extends beyond my PhD dissertation to explainable machine learning, natural language processing, deep learning, multi-agent systems, and predictive analytics. My master's dissertation focused on identifying cell phone defects from product reviews using natural language processing. My work spans electric vehicle analytics, smart grid fraud detection, cybersecurity, airline demand forecasting, autonomous systems, product defect discovery, and disaster damage assessment. Across these areas, I emphasize model reliability, interpretability, and rigorous experimental validation.
 
 - Peer reviewer for scientific journals published by Springer Nature, Elsevier, and IEEE
 
