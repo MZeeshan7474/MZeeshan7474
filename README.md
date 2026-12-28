@@ -3,7 +3,11 @@
 </p>
 
 <p align="center">
-  <a href="https://mzeeshan7474.github.io/"><b>Research Portfolio</b></a> · <a href="https://www.linkedin.com/in/m-zeeshan-younas-3313349b/">LinkedIn</a> · <a href="https://scholar.google.com/citations?user=l82R68gAAAAJ&amp;hl=en">Google Scholar</a> · <a href="https://orcid.org/0000-0002-5245-9812">ORCID</a>
+  <a href="https://mzeeshan7474.github.io/"><img src="assets/profile/link-website.svg" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/m-zeeshan-younas-3313349b/"><img src="assets/profile/link-linkedin.svg" alt="LinkedIn"/></a>
+  <a href="https://scholar.google.com/citations?user=l82R68gAAAAJ&amp;hl=en"><img src="assets/profile/link-scholar.svg" alt="Google Scholar"/></a>
+  <a href="https://orcid.org/0000-0002-5245-9812"><img src="assets/profile/link-orcid.svg" alt="ORCID"/></a>
+  <a href="https://www.researchgate.net/profile/M-Zeeshan-Younas"><img src="assets/profile/link-researchgate.svg" alt="ResearchGate"/></a>
 </p>
 
 ## About Me
@@ -73,6 +77,8 @@ Selected interactive demonstrations accompanying published research. Select a ca
 - [Share Data Through the Art of Visualization](https://www.coursera.org/account/accomplishments/certificate/53L636UXKUGS), Google (2022)
 
 ## Tools
+
+![Technology stack: Python, PyTorch, Hugging Face Transformers, YOLO, SUMO, CARLA, Unity, SHAP](assets/profile/technology.svg)
 
 Python, PyTorch, SUMO, CARLA, Unity, YOLO, Hugging Face Transformers, SHAP
 
