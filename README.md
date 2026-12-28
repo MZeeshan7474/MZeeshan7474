@@ -6,19 +6,7 @@
 
 ## About Me
 
-I am a PhD researcher in Computer Science at Southern Methodist University (SMU), specializing in Artificial Intelligence (AI). My doctoral research focuses on intelligent transportation systems, while my broader research addresses the reliability, interpretability, and practical applications of machine learning across different domains.
-
-**Doctoral Research**
-
-- Dissertation: *An Integrated Computer Vision and Machine Learning Framework for Adaptive Signal Control with an Equity Perspective*
-- Building vision-based reinforcement learning controllers for traffic signals and testing them under rain, snow, and low light
-- Using digital twins (SUMO, Unity) to validate camera-based traffic monitoring and performance measures against simulation ground truth
-
-**Other Research and Professional Service**
-
-Building on my master's research in Data Science and continuing through my doctoral studies, my broader research extends beyond my PhD dissertation to explainable machine learning, natural language processing, deep learning, multi-agent systems, and predictive analytics. My master's dissertation focused on identifying cell phone defects from product reviews using natural language processing. My work spans electric vehicle analytics, smart grid fraud detection, cybersecurity, airline demand forecasting, autonomous systems, product defect discovery, and disaster damage assessment. Across these areas, I emphasize model reliability, interpretability, and rigorous experimental validation.
-
-- Peer reviewer for scientific journals published by Springer Nature, Elsevier, and IEEE
+I am a PhD researcher in Computer Science at Southern Methodist University (SMU), specializing in Artificial Intelligence (AI). My doctoral dissertation, *An Integrated Computer Vision and Machine Learning Framework for Adaptive Signal Control with an Equity Perspective*, focuses on developing vision-based reinforcement learning controllers for traffic signals and evaluating their performance under rain, snow, and low-light conditions. I use digital twins (SUMO and Unity) to validate camera-based traffic monitoring and performance measures against simulation ground truth. Building on my master's research in Data Science, which focused on identifying cell phone defects from product reviews using natural language processing, my broader research explores explainable machine learning, deep learning, natural language processing, multi-agent systems, and predictive analytics. My work spans electric vehicle analytics, smart grid fraud detection, cybersecurity, airline demand forecasting, autonomous systems, product defect discovery, and disaster damage assessment, with an emphasis on model reliability, interpretability, and rigorous experimental validation. I also serve as a peer reviewer for scientific journals published by Springer Nature, Elsevier, and IEEE.
 
 ## Research Expertise
 
