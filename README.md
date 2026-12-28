@@ -10,6 +10,8 @@
   <a href="https://www.researchgate.net/profile/M-Zeeshan-Younas"><img src="assets/profile/link-researchgate.svg" alt="ResearchGate"/></a>
 </p>
 
+<img src="assets/profile/divider.gif" width="100%" alt=""/>
+
 ## About Me
 
 I am a PhD researcher in Computer Science at Southern Methodist University (SMU), specializing in Artificial Intelligence (AI), with a master's degree in Computer Science specializing in Data Science. My research interests include machine learning, deep reinforcement learning, computer vision, natural language processing, digital twins, explainable AI, and autonomous systems. My work focuses on developing reliable, interpretable, and data-driven AI solutions for real-world applications. I also serve as a peer reviewer for scientific journals published by Springer Nature, Elsevier, and IEEE.
@@ -18,6 +20,8 @@ I am a PhD researcher in Computer Science at Southern Methodist University (SMU)
 ![Research highlights: AI and machine learning doctoral research, five published-paper project demos, journal peer review](assets/profile/highlights.svg)
 
 [![Research in motion: animated illustrative traffic intersection with vehicle tracking, changing signals and the AI control loop. Not live traffic or experimental results.](assets/profile/research-in-motion.gif)](https://mzeeshan7474.github.io/portfolio/#panorama)
+
+<img src="assets/profile/divider.gif" width="100%" alt=""/>
 
 ## Research Expertise
 
@@ -33,6 +37,8 @@ I am a PhD researcher in Computer Science at Southern Methodist University (SMU)
 - Time Series Forecasting for airline route passenger demand
 - Social Media Analytics: disaster damage assessment from tweets with fine-tuned BERT
 
+<img src="assets/profile/divider.gif" width="100%" alt=""/>
+
 ## Featured Research Projects
 
 Selected interactive demonstrations accompanying published research. Select a card to open its repository.
@@ -46,6 +52,8 @@ Selected interactive demonstrations accompanying published research. Select a ca
 [![Smartphone Defect Discovery: Product review mining; Learned smoke-word features](assets/profile/smartphone-defect-discovery-nlp.svg)](https://github.com/MZeeshan7474/smartphone-defect-discovery-nlp)
 
 [![Open-World Intrusion Detection: Zero-day threat screening; Conformal abstention and novelty scoring](assets/profile/htcca-open-world-ids.svg)](https://github.com/MZeeshan7474/htcca-open-world-ids)
+
+<img src="assets/profile/divider.gif" width="100%" alt=""/>
 
 ## All Projects
 
@@ -65,6 +73,8 @@ Selected interactive demonstrations accompanying published research. Select a ca
 | [marl-knowledge-sharing-racing](https://github.com/MZeeshan7474/marl-knowledge-sharing-racing) | Multi-agent reinforcement learning racing simulation in which agents share what they learn |
 | [adas-complaint-failure-classification](https://github.com/MZeeshan7474/adas-complaint-failure-classification) | Classifies driver-assistance failures from NHTSA consumer complaints |
 
+<img src="assets/profile/divider.gif" width="100%" alt=""/>
+
 ## Certifications
 
 - [Moody School Leadership Academy](https://www.credly.com/badges/33c504e1-4740-41a0-b4a6-4b4cc07c4e87), Moody School of Graduate and Advanced Studies, SMU (2026)
@@ -78,12 +88,18 @@ Selected interactive demonstrations accompanying published research. Select a ca
 - [Data Analysis with Python](https://www.coursera.org/account/accomplishments/certificate/DC93785CQWSA), IBM (2022)
 - [Share Data Through the Art of Visualization](https://www.coursera.org/account/accomplishments/certificate/53L636UXKUGS), Google (2022)
 
+<img src="assets/profile/divider.gif" width="100%" alt=""/>
+
 ## Tools
 
 ![Technology stack: Python, PyTorch, Hugging Face Transformers, YOLO, SUMO, CARLA, Unity, SHAP](assets/profile/technology.svg)
 
 Python, PyTorch, SUMO, CARLA, Unity, YOLO, Hugging Face Transformers, SHAP
 
+<img src="assets/profile/divider.gif" width="100%" alt=""/>
+
 ## Connect With Me
 
 [Website](https://mzeeshan7474.github.io) | [LinkedIn](https://www.linkedin.com/in/m-zeeshan-younas-3313349b/) | [Google Scholar](https://scholar.google.com/citations?user=l82R68gAAAAJ&hl=en) | [ResearchGate](https://www.researchgate.net/profile/M-Zeeshan-Younas) | [ORCID](https://orcid.org/0000-0002-5245-9812)
+
+<img src="assets/profile/divider.gif" width="100%" alt=""/>
