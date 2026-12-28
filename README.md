@@ -19,7 +19,9 @@ I am a PhD researcher in Computer Science at Southern Methodist University (SMU)
 
 ![Research highlights: AI and machine learning doctoral research, five published-paper project demos, journal peer review](assets/profile/highlights.svg)
 
-[![Research in motion: animated illustrative traffic intersection with vehicle tracking, changing signals and the AI control loop. Not live traffic or experimental results.](assets/profile/research-in-motion.gif)](https://mzeeshan7474.github.io/portfolio/#panorama)
+[![Research in motion: camera-equipped traffic signals, tracked vehicles entering only on green, vehicle queues at red lights and protected pedestrian crossings. Illustrative animation, not experimental results.](assets/profile/research-in-motion.gif)](https://mzeeshan7474.github.io/portfolio/#panorama)
+
+![AI decision loop: camera frames flow into computer vision detection and tracking, traffic state estimation, reinforcement learning policy inference, and signal control. Intersection observations and rewards feed back to the learning system. Illustrative animation, not live model execution.](assets/profile/ai-decision-loop.gif)
 
 <img src="assets/profile/divider.gif" width="100%" alt=""/>
 
