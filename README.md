@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile/zeeshan-twin-lights.gif" alt="Zeeshan Younas, PhD Scholar in Computer Science at SMU, specializing in Artificial Intelligence; illustrative animated neural network with input, hidden and output layers" width="100%"/>
+  <img src="assets/profile/zeeshan-twin-flares.gif" alt="Zeeshan Younas, PhD Scholar in Computer Science at SMU, specializing in Artificial Intelligence; illustrative animated neural network with input, hidden and output layers" width="100%"/>
 </p>
 
 <p align="center">
