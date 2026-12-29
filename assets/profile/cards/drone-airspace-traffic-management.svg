@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="120" viewBox="0 0 750 120" role="img" aria-label="Drone Airspace Management">
+  <defs><linearGradient id="navy" x2="1" y2=".65"><stop stop-color="#152C48"/><stop offset="1" stop-color="#0B172B"/></linearGradient></defs>
+  <rect x="1" y="4" width="748" height="112" rx="15" fill="url(#navy)" stroke="#B0A1FF" stroke-opacity=".64" stroke-width="1.6"/>
+  <g transform="translate(18 29) scale(1.29)">
+  <rect x="1" y="1" width="46" height="46" rx="12" fill="#102139" stroke="#B0A1FF" stroke-opacity=".65" stroke-width="2"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.8">
+    <path stroke="#B0A1FF" d="M9 36L19 15L38 24L9 36ZM9 30A6 6 0 1 0 9.01 30M19 9A6 6 0 1 0 19.01 9M38 18A6 6 0 1 0 38.01 18"/>
+    
+  </g>
+
+</g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="98" y="39" font-size="25" font-weight="700" fill="#B0A1FF">Drone Airspace Management</text>
+    <text x="98" y="69" font-size="20" fill="#E0EBFA">Compares centralized planning with first-filed routing<tspan x="98" y="95">for delivery drones on safety, delay and fairness.</tspan></text>
+    <path d="M709 40l16-16m-15 0h15v15" fill="none" stroke="#B0A1FF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

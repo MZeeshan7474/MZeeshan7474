@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="120" viewBox="0 0 750 120" role="img" aria-label="EV Charging and Departure Times">
+  <defs><linearGradient id="navy" x2="1" y2=".65"><stop stop-color="#152C48"/><stop offset="1" stop-color="#0B172B"/></linearGradient></defs>
+  <rect x="1" y="4" width="748" height="112" rx="15" fill="url(#navy)" stroke="#FFD48B" stroke-opacity=".64" stroke-width="1.6"/>
+  <g transform="translate(18 29) scale(1.29)">
+  <rect x="1" y="1" width="46" height="46" rx="12" fill="#102139" stroke="#FFD48B" stroke-opacity=".65" stroke-width="2"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.8">
+    <path stroke="#FFD48B" d="M8 39H30M11 38V12Q11 9 14 9H25Q28 9 28 12V31Q28 37 34 37Q39 37 39 31V21M34 15H42V18Q42 22 38 22Q34 22 34 18ZM36 15V10M40 15V10"/>
+    <path stroke="#F2F7FF" d="M21 16L16 23H22L18 30"/>
+  </g>
+
+</g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="98" y="39" font-size="25" font-weight="700" fill="#FFD48B">EV Charging and Departure Times</text>
+    <text x="98" y="69" font-size="20" fill="#E0EBFA">Uses real charging sessions to test whether drivers<tspan x="98" y="95">accurately estimate when they will leave.</tspan></text>
+    <text x="725" y="38" text-anchor="end" font-size="14" font-weight="700" letter-spacing="1.3" fill="#ADC0D9">EXPLORATORY</text>
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="120" viewBox="0 0 630 120" role="img" aria-label="Smartphone Defect Discovery">
+  <defs><linearGradient id="navy" x2="1" y2=".65"><stop stop-color="#152C48"/><stop offset="1" stop-color="#0B172B"/></linearGradient></defs>
+  <rect x="1" y="4" width="628" height="112" rx="15" fill="url(#navy)" stroke="#B0A1FF" stroke-opacity=".64" stroke-width="1.6"/>
+  <g transform="translate(18 29) scale(1.29)">
+  <rect x="1" y="1" width="46" height="46" rx="12" fill="#102139" stroke="#B0A1FF" stroke-opacity=".65" stroke-width="2"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.8">
+    <path stroke="#B0A1FF" d="M17 7H31Q35 7 35 11V37Q35 41 31 41H17Q13 41 13 37V11Q13 7 17 7ZM21 11H27M22 36H26"/>
+    <path stroke="#F2F7FF" d="M18 26L22 21L25 25L30 18"/>
+  </g>
+
+</g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="98" y="39" font-size="25" font-weight="700" fill="#B0A1FF">Smartphone Defect Discovery</text>
+    <text x="98" y="69" font-size="20" fill="#E0EBFA">Finds signs of performance defects in customer<tspan x="98" y="95">reviews using NLP and learned smoke words.</tspan></text>
+    <path d="M589 40l16-16m-15 0h15v15" fill="none" stroke="#B0A1FF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
