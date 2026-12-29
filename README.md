@@ -11,7 +11,7 @@
   <a href="https://www.kaggle.com/zeeshanmirza"><img src="assets/profile/link-kaggle.svg" alt="Kaggle"/></a>
 </p>
 
-<img src="assets/profile/divider-static.png" width="100%" alt=""/>
+<img src="assets/profile/divider-solid.svg" width="100%" alt=""/>
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/heading-about-me-dark.svg"><img src="assets/profile/heading-about-me-light.svg" alt="About Me" height="32"></picture>
 
