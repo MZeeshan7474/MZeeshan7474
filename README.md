@@ -8,6 +8,7 @@
   <a href="https://scholar.google.com/citations?user=l82R68gAAAAJ&amp;hl=en"><img src="assets/profile/link-scholar.svg" alt="Google Scholar"/></a>
   <a href="https://orcid.org/0000-0002-5245-9812"><img src="assets/profile/link-orcid.svg" alt="ORCID"/></a>
   <a href="https://www.researchgate.net/profile/M-Zeeshan-Younas"><img src="assets/profile/link-researchgate.svg" alt="ResearchGate"/></a>
+  <a href="https://www.kaggle.com/zeeshanmirza"><img src="assets/profile/link-kaggle.svg" alt="Kaggle"/></a>
 </p>
 
 <img src="assets/profile/divider.gif" width="100%" alt=""/>
