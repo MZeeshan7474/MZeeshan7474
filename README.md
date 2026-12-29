@@ -12,7 +12,7 @@
 
 <img src="assets/profile/divider.gif" width="100%" alt=""/>
 
-## About Me
+## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/heading-about-me-dark.svg"><img src="assets/profile/heading-about-me-light.svg" alt="About Me" height="32"></picture>
 
 I am a PhD Scholar in Computer Science at Southern Methodist University (SMU), specializing in Artificial Intelligence (AI), with a master's degree in Computer Science specializing in Data Science. My research interests include machine learning, deep reinforcement learning, computer vision, natural language processing, digital twins, explainable AI, and autonomous systems. My work focuses on developing reliable, interpretable, and data-driven AI solutions for real-world applications. I also serve as a peer reviewer for scientific journals published by Springer Nature, Elsevier, and IEEE.
 
@@ -25,7 +25,7 @@ I am a PhD Scholar in Computer Science at Southern Methodist University (SMU), s
 
 <img src="assets/profile/divider.gif" width="100%" alt=""/>
 
-## Research Expertise
+## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/heading-research-expertise-dark.svg"><img src="assets/profile/heading-research-expertise-light.svg" alt="Research Expertise" height="32"></picture>
 
 - Deep Reinforcement Learning (DQN, MADDPG, MAPPO, QMIX) for traffic signal control and multi-agent coordination
 - Computer Vision (YOLOv11, ByteTrack) for traffic monitoring
@@ -41,7 +41,7 @@ I am a PhD Scholar in Computer Science at Southern Methodist University (SMU), s
 
 <img src="assets/profile/divider.gif" width="100%" alt=""/>
 
-## Featured Research Projects
+## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/heading-featured-research-projects-dark.svg"><img src="assets/profile/heading-featured-research-projects-light.svg" alt="Featured Research Projects" height="32"></picture>
 
 Selected interactive demonstrations accompanying published research. Select a card to open its repository.
 
@@ -57,7 +57,7 @@ Selected interactive demonstrations accompanying published research. Select a ca
 
 <img src="assets/profile/divider.gif" width="100%" alt=""/>
 
-## All Projects
+## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/heading-all-projects-dark.svg"><img src="assets/profile/heading-all-projects-light.svg" alt="All Projects" height="32"></picture>
 
 | Repository | What it does |
 |---|---|
@@ -77,7 +77,7 @@ Selected interactive demonstrations accompanying published research. Select a ca
 
 <img src="assets/profile/divider.gif" width="100%" alt=""/>
 
-## Certifications
+## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/heading-certifications-dark.svg"><img src="assets/profile/heading-certifications-light.svg" alt="Certifications" height="32"></picture>
 
 - [Moody School Leadership Academy](https://www.credly.com/badges/33c504e1-4740-41a0-b4a6-4b4cc07c4e87), Moody School of Graduate and Advanced Studies, SMU (2026)
 - [Responsible Conduct of Research (RCR): Engineering and Computing](https://www.citiprogram.org/verify/?wc0aaada9-7f87-4106-89a2-1796882055c7-73086324), CITI Program (2025)
@@ -92,7 +92,7 @@ Selected interactive demonstrations accompanying published research. Select a ca
 
 <img src="assets/profile/divider.gif" width="100%" alt=""/>
 
-## Tools
+## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/heading-tools-dark.svg"><img src="assets/profile/heading-tools-light.svg" alt="Tools" height="32"></picture>
 
 ![Technology stack: Python, PyTorch, Hugging Face Transformers, YOLO, SUMO, CARLA, Unity, SHAP](assets/profile/technology.svg)
 
@@ -100,7 +100,7 @@ Python, PyTorch, SUMO, CARLA, Unity, YOLO, Hugging Face Transformers, SHAP
 
 <img src="assets/profile/divider.gif" width="100%" alt=""/>
 
-## Connect With Me
+## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/heading-connect-with-me-dark.svg"><img src="assets/profile/heading-connect-with-me-light.svg" alt="Connect With Me" height="32"></picture>
 
 [Website](https://mzeeshan7474.github.io) | [LinkedIn](https://www.linkedin.com/in/m-zeeshan-younas-3313349b/) | [Google Scholar](https://scholar.google.com/citations?user=l82R68gAAAAJ&hl=en) | [ResearchGate](https://www.researchgate.net/profile/M-Zeeshan-Younas) | [ORCID](https://orcid.org/0000-0002-5245-9812)
 
